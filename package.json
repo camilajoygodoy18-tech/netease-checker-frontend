@@ -1,0 +1,12 @@
+{
+  "name": "checkton-frontend",
+  "version": "1.0.0",
+  "description": "Checkton - Netease Games Checker Frontend",
+  "main": "index.html",
+  "scripts": {
+    "start": "serve -s ."
+  },
+  "dependencies": {
+    "serve": "^14.2.0"
+  }
+}
